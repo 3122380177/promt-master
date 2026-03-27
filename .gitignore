@@ -1,0 +1,40 @@
+# AI Agent Template - .gitignore
+
+# Session-specific files (optional - can be committed for team sharing)
+.agent/memory/sessions/
+
+# Personal notes (optional)
+.agent/memory/personal/
+
+# Temporary files
+*.tmp
+*.temp
+.DS_Store
+Thumbs.db
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Optional: Uncomment if you want to keep memory files private
+# .agent/memory/current/context.md
+# .agent/memory/current/task.md
+# .agent/memory/current/pending-issues.md
